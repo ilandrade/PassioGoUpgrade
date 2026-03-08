@@ -1,0 +1,27 @@
+{
+  "name": "harvard-go",
+  "version": "1.0.0",
+  "description": "Harvard Go! — A real-time shuttle tracker for Harvard University's campus bus system. Displays live vehicle positions, route polylines, stop schedules, and full timetables using the PassioGo API and Mapbox GL JS.",
+  "main": "app.js",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "dev": "python3 -m http.server 8080 --bind 127.0.0.1"
+  },
+  "keywords": [
+    "harvard",
+    "shuttle",
+    "transit",
+    "passiogo",
+    "mapbox",
+    "real-time",
+    "schedule"
+  ],
+  "author": "Isabella Andrade",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ilandrade/PassioGoUpgrade.git"
+  }
+}
